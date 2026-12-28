@@ -1,41 +1,111 @@
-doc "Awesome Name" {
+doc "Awesome Oceanography" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of awesome resources, tools, data, and organizations for the study and exploration of the ocean.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | Oceanography is the scientific study of the ocean, including its physical, chemical, biological, and geological aspects. This list is for students, researchers, marine scientists, and anyone fascinated by the world's oceans.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "General Resources" {
+    | - [NOAA Ocean Exploration](https://oceanexplorer.noaa.gov/) – US National Oceanic and Atmospheric Administration’s hub for ocean discovery.
+    | - [Oceanography (Wikipedia)](https://en.wikipedia.org/wiki/Oceanography) – Overview of the field.
+    | - [Scripps Institution of Oceanography](https://scripps.ucsd.edu/) – Leading research institution in marine science.
+    | - [Marine Science Today](https://www.marinesciencetoday.com/) – News and insights about the ocean and marine environment.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Learning & Courses" {
+    | - [MIT OpenCourseWare: Introduction to Oceanography](https://ocw.mit.edu/courses/earth-atmospheric-and-planetary-sciences/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/) – Free course with lectures and materials.
+    | - [Coursera: Oceanography](https://www.coursera.org/learn/oceanography) – Introductory course on the ocean environment.
+    | - [edX: Our Oceans](https://www.edx.org/course/our-oceans) – Learn about the ocean’s role in global systems.
+    | - [Earthdata for Students](https://earthdata.nasa.gov/learn/toolkits/oceanography-toolkit) – NASA's Earth science toolkit for oceanography learners.
+  }
+
+  section "Data Sources & APIs" {
+    | - [NASA OceanColor Web](https://oceancolor.gsfc.nasa.gov/) – Satellite data on ocean biology and color.
+    | - [Copernicus Marine Environment Monitoring Service (CMEMS)](https://marine.copernicus.eu/) – Real-time and historical ocean data.
+    | - [World Ocean Database (WOD)](https://www.ncei.noaa.gov/products/world-ocean-database) – NOAA’s global oceanographic data.
+    | - [Global Ocean Observing System (GOOS)](https://www.goosocean.org/) – Framework for sustained ocean observations.
+    | - [Marine Data Exchange](https://data.marinedataexchange.co.uk/) – Offshore marine data from the UK.
+  }
+
+  section "Visualization & Mapping" {
+    | - [Ocean Data View (ODV)](https://odv.awi.de/) – Interactive exploration and visualization of oceanographic data.
+    | - [Marine Regions](https://www.marineregions.org/) – Standardized marine geographical data.
+    | - [Seabed 2030](https://seabed2030.org/) – Global ocean floor mapping project.
+    | - [Bathymetric Data Viewer (NOAA)](https://maps.ngdc.noaa.gov/viewers/bathymetry/) – View and access seafloor data.
+  }
+
+  section "Marine Biology" {
+    | - [Ocean Biodiversity Information System (OBIS)](https://obis.org/) – Global database of marine species distributions.
+    | - [Marine Species Identification Portal](https://species-identification.org/) – Tools to identify marine life.
+    | - [ReefBase](https://www.reefbase.org/) – Information system for coral reefs.
+  }
+
+  section "Physical & Chemical Oceanography" {
+    | - [ARGO Float Data](https://argo.ucsd.edu/) – Global array of profiling floats for temperature and salinity.
+    | - [GLODAP](https://www.glodap.info/) – Global ocean data on carbon and alkalinity.
+    | - [IOOS](https://ioos.noaa.gov/) – Integrated ocean observing system for US coastal and ocean waters.
+  }
+
+  section "Geological Oceanography" {
+    | - [GEBCO](https://www.gebco.net/) – Global bathymetric charts of the oceans.
+    | - [Seafloor Explorer](https://www.seafloorexplorer.org/) – Crowdsourced classification of ocean floor imagery.
+    | - [Integrated Ocean Drilling Program (IODP)](https://iodp.org/) – International marine research drilling.
+  }
+
+  section "Climate & Ocean Interaction" {
+    | - [El Niño & La Niña (NOAA)](https://www.climate.gov/enso) – Information on ENSO and its oceanic impacts.
+    | - [NASA Ocean & Climate](https://climate.nasa.gov/ocean/) – NASA's research on the ocean-climate link.
+    | - [IPCC Ocean Reports](https://www.ipcc.ch/srocc/) – Special reports on the ocean and cryosphere in climate change.
+  }
+
+  section "Remote Sensing & Satellites" {
+    | - [GHRSST](https://www.ghrsst.org/) – Global High-Resolution Sea Surface Temperature data.
+    | - [ESA Ocean Satellite Missions](https://www.esa.int/Applications/Observing_the_Earth/Oceans) – European Space Agency satellite data.
+    | - [MODIS-Aqua](https://modis.gsfc.nasa.gov/about/specs/#aqua) – Ocean color monitoring from satellites.
+  }
+
+  section "Ocean Observation & Monitoring" {
+    | - [Ocean Observatories Initiative (OOI)](https://oceanobservatories.org/) – US coastal and global ocean observing system.
+    | - [Neptune Canada](https://www.oceannetworks.ca/) – Cabled ocean observatory in the Northeast Pacific.
+    | - [SOOS – Southern Ocean Observing System](https://www.soos.aq/) – Observing Southern Ocean systems.
+  }
+
+  section "Software & Tools" {
+    | - [Marine Geospatial Ecology Tools (MGET)](https://mgel.env.duke.edu/mget/) – ArcGIS toolbox for marine ecology.
+    | - [Ferret](https://ferret.pmel.noaa.gov/Ferret/) – Analysis and visualization for gridded ocean data.
+    | - [Panoply](https://www.giss.nasa.gov/tools/panoply/) – NetCDF, HDF and GRIB viewer from NASA.
+  }
+
+  section "Organizations & Projects" {
+    | - [Intergovernmental Oceanographic Commission (IOC)](https://ioc.unesco.org/) – UNESCO’s coordination body for ocean science.
+    | - [Woods Hole Oceanographic Institution](https://www.whoi.edu/) – US-based leader in marine science.
+    | - [Monterey Bay Aquarium Research Institute (MBARI)](https://www.mbari.org/) – Cutting-edge marine research.
+    | - [UN Decade of Ocean Science](https://oceandecade.org/) – Global campaign for sustainable ocean development.
+  }
+
+  section "Journals & Publications" {
+    | - *Oceanography* – [https://tos.org/oceanography](https://tos.org/oceanography)
+    | - *Journal of Geophysical Research: Oceans* – [https://agupubs.onlinelibrary.wiley.com/journal/21699275](https://agupubs.onlinelibrary.wiley.com/journal/21699275)
+    | - *Deep Sea Research* – [https://www.journals.elsevier.com/deep-sea-research-part-i-oceanographic-research-papers](https://www.journals.elsevier.com/deep-sea-research-part-i-oceanographic-research-papers)
+    | - *Marine Ecology Progress Series (MEPS)* – [https://www.int-res.com/journals/meps/](https://www.int-res.com/journals/meps/)
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Climate Change](https://github.com/brandonhimpfen/awesome-climate-change)**
+    | - **[Awesome Sustainability](https://github.com/brandonhimpfen/awesome-sustainability)**
+    | - **[Awesome Environmental Science](https://github.com/brandonhimpfen/awesome-environmental-science)**
+    | - **[Awesome Open Data](https://github.com/brandonhimpfen/awesome-open-data)**
   }
 
   section "Contribute" {
@@ -45,17 +115,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
