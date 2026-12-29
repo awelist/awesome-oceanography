@@ -1,33 +1,31 @@
-# Awesome Oceanography [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Oceanography
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [General Resources](#general-resources)
+- [Learning & Courses](#learning-courses)
+- [Data Sources & APIs](#data-sources-apis)
+- [Visualization & Mapping](#visualization-mapping)
+- [Marine Biology](#marine-biology)
+- [Physical & Chemical Oceanography](#physical-chemical-oceanography)
+- [Geological Oceanography](#geological-oceanography)
+- [Climate & Ocean Interaction](#climate-ocean-interaction)
+- [Remote Sensing & Satellites](#remote-sensing-satellites)
+- [Ocean Observation & Monitoring](#ocean-observation-monitoring)
+- [Software & Tools](#software-tools)
+- [Organizations & Projects](#organizations-projects)
+- [Journals & Publications](#journals-publications)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of awesome resources, tools, data, and organizations for the study and exploration of the ocean.
 
 Oceanography is the scientific study of the ocean, including its physical, chemical, biological, and geological aspects. This list is for students, researchers, marine scientists, and anyone fascinated by the world's oceans.
-
-## Contents
-
-- [General Resources](#general-resources)
-- [Learning & Courses](#learning--courses)
-- [Data Sources & APIs](#data-sources--apis)
-- [Visualization & Mapping](#visualization--mapping)
-- [Marine Biology](#marine-biology)
-- [Physical & Chemical Oceanography](#physical--chemical-oceanography)
-- [Geological Oceanography](#geological-oceanography)
-- [Climate & Ocean Interaction](#climate--ocean-interaction)
-- [Remote Sensing & Satellites](#remote-sensing--satellites)
-- [Ocean Observation & Monitoring](#ocean-observation--monitoring)
-- [Software & Tools](#software--tools)
-- [Organizations & Projects](#organizations--projects)
-- [Journals & Publications](#journals--publications)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## General Resources
 
@@ -120,7 +118,7 @@ Oceanography is the scientific study of the ocean, including its physical, chemi
 - **[Awesome Sustainability](https://github.com/brandonhimpfen/awesome-sustainability)**
 - **[Awesome Environmental Science](https://github.com/brandonhimpfen/awesome-environmental-science)**
 - **[Awesome Open Data](https://github.com/brandonhimpfen/awesome-open-data)**
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
@@ -129,4 +127,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
